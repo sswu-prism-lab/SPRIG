@@ -1,0 +1,17 @@
+# Patient data, features, model weights, and results never belong in this repository.
+/data/
+/outputs/
+/configs/dataset.json
+*.nii
+*.nii.gz
+*.dcm
+*.npy
+*.pt
+*.pth
+
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+build/

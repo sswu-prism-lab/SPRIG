@@ -1,0 +1,5 @@
+{
+  "hgg_root": "/path/to/BraTS2019/HGG",
+  "lgg_root": "/path/to/BraTS2019/LGG",
+  "genomic_manifest": "/path/to/genomic_table.csv"
+}

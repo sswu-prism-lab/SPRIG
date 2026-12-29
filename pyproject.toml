@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sprig"
+version = "0.2.0"
+description = "Sparse patient-specific region-gene interaction selection for MRI-genomic IDH classification in glioma"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Yunseo Kim", email = "20231339@sungshin.ac.kr" },
+  { name = "Jiho Lee", email = "20231414@sungshin.ac.kr" },
+  { name = "Wonjun Ko", email = "wjko@sungshin.ac.kr" },
+]
+keywords = [
+  "glioma",
+  "idh-classification",
+  "radiogenomics",
+  "multimodal-fusion",
+  "sparse-attention",
+  "uncertainty-estimation",
+  "bipartite-graph",
+]
+dependencies = [
+  "matplotlib>=3.8",
+  "nibabel>=5.0",
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "scikit-learn>=1.4,<1.10",
+  "scipy>=1.12",
+  "torch>=2.2",
+]
+
+[project.urls]
+Homepage = "https://github.com/sswu-prism-lab/SPRIG"
+Repository = "https://github.com/sswu-prism-lab/SPRIG"
+
+[project.optional-dependencies]
+graph = ["torch-geometric>=2.5"]
+simulation = ["jax>=0.4.30", "optax>=0.2"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+sprig = "sprig.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["simulation"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["legacy"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["B905"]
