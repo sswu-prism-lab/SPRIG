@@ -102,8 +102,8 @@ sprig pipeline --output outputs/paper --dry-run
 - **Responsible interpretation:** The *k* selected genes define active cross-modal message-passing channels rather than an exclusive diagnostic gene panel, and small-cohort selections ($N = 59$) must be evaluated against the permutation null (`sprig selection`).
 
 ## Citation
-
-```bibtex
+This work is currently under reivew.
+<!-- ```bibtex
 @article{kim2026sprig,
   title   = {SPRIG: Sparse Patient-Specific Region--Gene Interaction Selection for MRI--Genomic IDH Classification in Glioma},
   author  = {Kim, Yunseo and Lee, Jiho and Ko, Wonjun},
@@ -111,7 +111,7 @@ sprig pipeline --output outputs/paper --dry-run
   year    = {2026},
   note    = {Manuscript under review}
 }
-```
+``` -->
 
 ## License
 
