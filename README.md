@@ -1,6 +1,6 @@
 # SPRIG
 
-Official implementation of **SPRIG: Sparse Patient-Specific Region–Gene Interaction Selection for MRI–Genomic IDH Classification in Glioma** (PRISM Lab, Sungshin Women's University).
+Official implementation of **SPRIG: Sparse Patient-Specific Region–Gene Interaction Selection for MRI–Genomic IDH Classification in Glioma** (Yunseo Kim, Jiho Lee, Wonjun Ko @ Dept. AI Convergence, Sungshin Women's University).
 
 ## Overview
 
